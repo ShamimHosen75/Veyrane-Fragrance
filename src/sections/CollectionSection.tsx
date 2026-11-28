@@ -57,29 +57,29 @@ const Card = ({ product, index }: { product: Product; index: number }) => {
         }}
       >
         <span
-          className="tabular absolute left-4 top-4 z-10 text-[0.65rem] tracking-wide2"
+          className="tabular absolute left-3 top-3 z-10 text-[0.6rem] tracking-wide2 sm:left-4 sm:top-4 sm:text-[0.65rem]"
           style={{ color: product.theme.textColor, opacity: 0.6 }}
         >
           {String(index + 1).padStart(2, '0')}
         </span>
         <ProductImage
           product={product}
-          className="absolute inset-0 h-full w-full object-contain p-6 transition-transform duration-[1.2s] ease-luxe group-hover:-translate-y-2 group-hover:scale-[1.04]"
-          sizes="(max-width: 640px) 90vw, (max-width: 1024px) 45vw, 22vw"
+          className="absolute inset-0 h-full w-full object-contain p-3 transition-transform duration-[1.2s] ease-luxe group-hover:-translate-y-2 group-hover:scale-[1.04] sm:p-6"
+          sizes="(max-width: 1024px) 45vw, 22vw"
         />
         <button
           type="button"
           onClick={() => openQuickView(product.id)}
-          className="absolute bottom-4 left-1/2 z-10 flex -translate-x-1/2 translate-y-3 items-center gap-2 rounded-full border border-ivory/20 bg-obsidian/70 px-4 py-2 text-[0.65rem] uppercase tracking-wide2 text-ivory opacity-0 backdrop-blur transition-all duration-500 ease-luxe focus-visible:translate-y-0 focus-visible:opacity-100 group-hover:translate-y-0 group-hover:opacity-100 max-md:translate-y-0 max-md:opacity-100"
+          className="absolute bottom-2.5 left-1/2 z-10 flex -translate-x-1/2 translate-y-3 items-center gap-1.5 whitespace-nowrap rounded-full border border-ivory/20 bg-obsidian/70 px-3 py-1.5 text-[0.56rem] sm:bottom-4 sm:gap-2 sm:px-4 sm:py-2 sm:text-[0.65rem] uppercase tracking-wide2 text-ivory opacity-0 backdrop-blur transition-all duration-500 ease-luxe focus-visible:translate-y-0 focus-visible:opacity-100 group-hover:translate-y-0 group-hover:opacity-100 max-md:translate-y-0 max-md:opacity-100"
           aria-label={`Quick view ${product.name}`}
         >
           <Eye size={13} aria-hidden /> Quick View
         </button>
       </div>
-      <div className="flex flex-1 flex-col p-5">
+      <div className="flex flex-1 flex-col p-3 sm:p-5">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <h3 id={`card-${product.id}`} className="font-display text-2xl leading-tight">
+            <h3 id={`card-${product.id}`} className="font-display text-base leading-tight sm:text-2xl">
               <a
                 href="#product"
                 className="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
@@ -91,20 +91,20 @@ const Card = ({ product, index }: { product: Product; index: number }) => {
                 {product.name}
               </a>
             </h3>
-            <p className="mt-1 font-editorial text-sm italic text-champagne">{product.tagline}</p>
+            <p className="mt-1 font-editorial text-xs italic text-champagne sm:text-sm">{product.tagline}</p>
           </div>
         </div>
-        <p className="mt-3 text-xs text-taupe">
+        <p className="mt-3 hidden text-xs text-taupe sm:block">
           {[product.topNotes[0], product.heartNotes[0], product.baseNotes[0]].map((n) => n?.name).join(' · ')}
         </p>
-        <div className="mt-auto flex items-center justify-between gap-3 pt-5">
+        <div className="mt-auto flex flex-col gap-2.5 pt-3 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:pt-5">
           <div>
             <span className="block text-[0.6rem] uppercase tracking-wide2 text-taupe">From</span>
             <Price amount={from} size="sm" />
           </div>
           <button
             type="button"
-            className="relative z-10 inline-flex h-10 items-center gap-2 rounded-full border border-champagne/50 px-4 text-[0.65rem] font-semibold uppercase tracking-wide2 text-ivory transition-colors hover:bg-champagne hover:text-obsidian"
+            className="relative z-10 inline-flex h-9 items-center justify-center gap-2 rounded-full sm:h-10 border border-champagne/50 px-4 text-[0.65rem] font-semibold uppercase tracking-wide2 text-ivory transition-colors hover:bg-champagne hover:text-obsidian"
             onClick={() => addToBag(product, variant, 1)}
             aria-label={`Add ${product.name} ${variant.sizeMl}ml to bag`}
             data-testid={`collection-add-${product.id}`}
@@ -112,7 +112,7 @@ const Card = ({ product, index }: { product: Product; index: number }) => {
             <ShoppingBag size={13} aria-hidden /> Add
           </button>
         </div>
-        <div className="mt-4">
+        <div className="mt-3 sm:mt-4">
           <AvailabilityBadge availability={product.availability} />
         </div>
       </div>
@@ -145,7 +145,7 @@ export const CollectionSection = () => {
             {signatureCollection.description}
           </p>
         </div>
-        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+        <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-14 sm:gap-5 lg:grid-cols-3 xl:grid-cols-5">
           {signatureCollection.productIds.map((id, i) => (
             <Card key={id} product={productById(id)} index={i} />
           ))}

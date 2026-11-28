@@ -10,8 +10,8 @@ const MAP: Record<Availability, { label: string; dot: string }> = {
 export const AvailabilityBadge = ({ availability }: { availability: Availability }) => {
   const m = MAP[availability];
   return (
-    <span className="chip border-bronze-border/80 text-[0.64rem]">
-      <span className={`h-1.5 w-1.5 rounded-full ${m.dot}`} aria-hidden />
+    <span className="chip whitespace-nowrap border-bronze-border/80 text-[0.64rem] max-sm:gap-1.5 max-sm:px-2.5 max-sm:text-[0.52rem] max-sm:tracking-wide">
+      <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${m.dot}`} aria-hidden />
       {m.label}
     </span>
   );

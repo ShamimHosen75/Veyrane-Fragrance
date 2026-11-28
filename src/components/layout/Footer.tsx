@@ -13,8 +13,8 @@ export const Footer = () => (
     >
       Veyrane
     </div>
-    <div className="container-luxe relative grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
-      <div>
+    <div className="container-luxe relative grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-[1.4fr_1fr_1fr_1fr] md:gap-12">
+      <div className="col-span-2 md:col-span-1">
         <Logo className="h-14 w-auto" />
         <p className="mt-6 max-w-xs font-display text-xl italic leading-snug text-ivory/80">
           {brand.tagline}
