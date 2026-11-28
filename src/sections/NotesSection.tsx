@@ -153,7 +153,7 @@ export const NotesSection = () => {
                 <p className="eyebrow" style={{ color: accent }}>
                   {product.name} · {meta.timing}
                 </p>
-                <h3 className="mt-3 font-display text-4xl font-light md:text-5xl">{meta.title}</h3>
+                <h3 className="mt-3 font-display text-4xl font-semibold md:text-5xl">{meta.title}</h3>
                 <p className="body-lg mt-4 max-w-md">{meta.description}</p>
                 <ul className="mt-10 grid gap-5 sm:grid-cols-2">
                   {notes.map((n, i) => (

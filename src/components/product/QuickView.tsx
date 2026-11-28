@@ -47,7 +47,7 @@ export const QuickView = () => {
             <p className="eyebrow mb-3">
               {product.category} · {product.family}
             </p>
-            <h3 className="font-display text-4xl font-light">{product.name}</h3>
+            <h3 className="font-display text-4xl font-semibold">{product.name}</h3>
             <p className="mt-2 font-editorial text-lg italic text-champagne">{product.tagline}</p>
             <p className="mt-4 text-sm leading-relaxed text-ivory/75">{product.description}</p>
             <p className="mt-3 text-xs text-taupe">

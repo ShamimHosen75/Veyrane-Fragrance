@@ -226,7 +226,7 @@ export const ExperienceSection = () => {
                 animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                 exit={{ opacity: 0, y: -40, filter: 'blur(8px)' }}
                 transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-                className="block font-editorial text-[34vw] leading-none md:text-[24vw]"
+                className="block font-brand font-semibold text-[34vw] leading-none md:text-[24vw]"
                 style={{ color: 'color-mix(in srgb, var(--p-text) 6%, transparent)' }}
               >
                 {product.shortName}
@@ -381,7 +381,7 @@ export const ExperienceSection = () => {
                   <p className="text-[0.7rem] uppercase tracking-wide2 opacity-60">
                     {product.gender} · {product.family}
                   </p>
-                  <h2 className="mt-2 font-display text-5xl font-light md:text-6xl">{product.name}</h2>
+                  <h2 className="mt-2 font-display text-5xl font-semibold md:text-6xl">{product.name}</h2>
                   <p
                     className="mt-2 font-editorial text-xl italic md:text-2xl"
                     style={{ color: 'var(--p-accent)' }}

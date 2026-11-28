@@ -14,9 +14,14 @@ export default {
         whatsapp: '#25D366',
       },
       fontFamily: {
-        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        editorial: ['"Bodoni Moda"', 'Didot', 'Georgia', 'serif'],
-        sans: ['"Manrope Variable"', 'Manrope', 'Montserrat', 'system-ui', 'sans-serif'],
+        // Headlines: high-contrast Didone serif with a strong bold and a sculpted italic.
+        display: ['"Playfair Display Variable"', '"Playfair Display"', 'Didot', 'Georgia', 'serif'],
+        // Italic accents inside headlines (gold words, taglines).
+        editorial: ['"Playfair Display Variable"', '"Playfair Display"', 'Didot', 'Georgia', 'serif'],
+        // Brand capitals: Roman inscriptional caps for the wordmark-style giant product names.
+        brand: ['"Cinzel Variable"', 'Cinzel', 'Trajan Pro', 'Georgia', 'serif'],
+        // Body & UI: geometric sans with a fashion-house feel.
+        sans: ['"Jost Variable"', 'Jost', 'Futura', 'system-ui', 'sans-serif'],
       },
       letterSpacing: { luxe: '0.32em', wide2: '0.18em' },
       transitionTimingFunction: { luxe: 'cubic-bezier(0.22, 1, 0.36, 1)' },

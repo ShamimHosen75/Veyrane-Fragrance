@@ -122,7 +122,7 @@ export const Preloader = () => {
           className="pl-emblem h-28 w-auto drop-shadow-[0_0_40px_rgba(198,164,119,0.35)] md:h-36"
         />
         <div
-          className="mt-8 flex overflow-hidden font-display text-3xl font-light tracking-[0.42em] text-ivory md:text-4xl"
+          className="mt-8 flex overflow-hidden font-brand text-3xl font-semibold tracking-[0.42em] text-ivory md:text-4xl"
           aria-hidden
         >
           {letters.map((l, i) => (

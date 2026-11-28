@@ -21,12 +21,13 @@ Gold is used as a gradient (`.btn-gold`, `.gold-text`) with a restrained highlig
 
 ## Typography
 
-| Role              | Font                       | Notes                                                        |
-| ----------------- | -------------------------- | ------------------------------------------------------------ |
-| Headlines         | Cormorant Garamond 300–600 | `.display-xl/.display-lg/.display-md`, fluid `clamp()` sizes |
-| Editorial accents | Bodoni Moda (italic)       | `.editorial`, giant product word                             |
-| Body & UI         | Manrope Variable           | Uppercase micro-labels use `tracking-luxe` (0.32em)          |
-| Fallback          | Montserrat → system sans   |                                                              |
+| Role              | Font                     | Notes                                                        |
+| ----------------- | ------------------------ | ------------------------------------------------------------ |
+| Headlines         | Playfair Display 500–600 | `.display-xl/.display-lg/.display-md`, fluid `clamp()` sizes |
+| Editorial accents | Playfair Display italic  | `.editorial` gold words, taglines                            |
+| Brand capitals    | Cinzel 500–700           | `font-brand`: giant product word, preloader, bottle label    |
+| Body & UI         | Jost Variable            | Uppercase micro-labels use `tracking-luxe` (0.32em)          |
+| Fallback          | Montserrat → system sans |                                                              |
 
 Fonts are self-hosted via `@fontsource` (no third-party font requests), loaded with `font-display: swap`.
 
