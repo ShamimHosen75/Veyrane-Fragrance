@@ -18,6 +18,8 @@ All content is local TypeScript — no backend, database or API. Edit these file
 
 `id, slug, name, shortName, tagline, description, category, gender, family, variants[], defaultVariantId, image, imageAlt, modelPath?, theme{bottleColor, liquidDeep, metalColor, labelColor, labelInk, backgroundColor, glowColor, textColor, accentColor}, lightingPreset, topNotes[], heartNotes[], baseNotes[], availability, mood[]`
 
+Every product uses a dark `theme.backgroundColor` so the whole site stays on the dark luxury palette (BLANC included: ivory bottle, dark pearl-graphite stage). To retune a product's stage, change `backgroundColor` (page/stage/viewer backdrop) and `glowColor` (soft light pool behind the bottle) in `src/data/products.ts`; keep `textColor` light so copy stays readable.
+
 Variants: `{ id: '50ml', sizeMl: 50, price, salePrice?, available }`. Only configured sizes are shown. `salePrice` must be lower than `price` (shown as a strike-through).
 
 `availability`: `in-stock | limited | pre-order | out-of-stock` (out-of-stock disables ordering buttons).

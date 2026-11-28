@@ -52,8 +52,8 @@ export const LIGHTING: Record<LightingPresetId, LightingPreset> = {
     keyIntensity: 2.2,
     rim: '#ffe6c2',
     rimIntensity: 3,
-    fill: '#e8dccb',
-    ambient: 0.65,
+    fill: '#3a3128',
+    ambient: 0.42,
     envIntensity: 1.3,
   },
 };

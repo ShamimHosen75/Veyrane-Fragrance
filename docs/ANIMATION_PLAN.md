@@ -14,14 +14,14 @@ R3F useFrame ──► poseAt(progress) keyframes ──► damped bottle/camera
 
 ## Scenes (progress ranges in `src/scenes/experienceState.ts`)
 
-| #   | Scene             | Range     | 3D                                                                           | DOM                                                               |
-| --- | ----------------- | --------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 01  | The Arrival       | 0–0.14    | Bottle right, floating, slow auto-spin                                       | Hero copy line-mask reveal after preloader, scroll cue            |
-| 02  | The Craftsmanship | 0.14–0.34 | Camera dollies to cap/shoulder, rotates to 3/4                               | Three craft callouts, hairlines draw in                           |
-| 03  | The Essence       | 0.34–0.52 | Ingredients (from product notes) orbit in                                    | Notes chips                                                       |
-| 04  | The Collection    | 0.52–0.80 | Scroll picks product; 360° switch spin + colour cross-fade + lighting preset | Name/tagline/description, swatches, prev/next (scroll to product) |
-| 05  | The Desire        | 0.80–0.96 | Bottle moves left                                                            | Size, price, Add to Bag / COD / WhatsApp                          |
-| 06  | The Experience    | 0.96–1    | Bottle lifts away                                                            | "Continue the journey" hand-off                                   |
+| #   | Scene             | Range     | 3D                                                                                                                                 | DOM                                                               |
+| --- | ----------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| 01  | The Arrival       | 0–0.14    | Bottle right, floating, slow auto-spin                                                                                             | Hero copy line-mask reveal after preloader, scroll cue            |
+| 02  | The Craftsmanship | 0.14–0.34 | Camera dollies to cap/shoulder, rotates to 3/4                                                                                     | Three craft callouts, hairlines draw in                           |
+| 03  | The Essence       | 0.34–0.52 | Ingredients (from product notes) orbit in                                                                                          | Notes chips                                                       |
+| 04  | The Collection    | 0.52–0.80 | Scroll picks product; 1.7 s sine-eased 360° spin + slow colour/lighting cross-fade (interruptions continue from the current angle) | Name/tagline/description, swatches, prev/next (scroll to product) |
+| 05  | The Desire        | 0.80–0.96 | Bottle moves left                                                                                                                  | Size, price, Add to Bag / COD / WhatsApp                          |
+| 06  | The Experience    | 0.96–1    | Bottle lifts away                                                                                                                  | "Continue the journey" hand-off                                   |
 
 ## Other motion
 

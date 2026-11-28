@@ -196,7 +196,7 @@ export const ExperienceSection = () => {
           (sticky as React.MutableRefObject<HTMLDivElement | null>).current = n;
           (stickyRef as React.MutableRefObject<HTMLDivElement | null>).current = n;
         }}
-        className="grain sticky top-0 h-[100svh] w-full overflow-hidden transition-[background-color,color] duration-[1200ms] ease-luxe"
+        className="grain sticky top-0 h-[100svh] w-full overflow-hidden transition-[background-color,color] duration-[1600ms] ease-luxe"
         style={{ backgroundColor: 'var(--p-bg)', color: 'var(--p-text)' }}
         onKeyDown={(e) => {
           if (sceneIndex !== 3) return;
@@ -207,7 +207,7 @@ export const ExperienceSection = () => {
         {/* Ambient light pool */}
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 transition-opacity duration-1000"
+          className="pointer-events-none absolute inset-0 transition-opacity duration-[1600ms]"
           style={{
             background:
               'radial-gradient(60% 55% at 70% 55%, color-mix(in srgb, var(--p-glow) 55%, transparent) 0%, transparent 70%), radial-gradient(40% 30% at 70% 92%, color-mix(in srgb, var(--p-glow) 35%, transparent) 0%, transparent 70%)',
@@ -225,7 +225,7 @@ export const ExperienceSection = () => {
                 initial={{ opacity: 0, y: 40, filter: 'blur(8px)' }}
                 animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                 exit={{ opacity: 0, y: -40, filter: 'blur(8px)' }}
-                transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
                 className="block font-editorial text-[34vw] leading-none md:text-[24vw]"
                 style={{ color: 'color-mix(in srgb, var(--p-text) 6%, transparent)' }}
               >
@@ -375,7 +375,7 @@ export const ExperienceSection = () => {
                   initial={{ opacity: 0, x: 24 }}
                   animate={{ opacity: 1, x: 0 }}
                   exit={{ opacity: 0, x: -24 }}
-                  transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
                   aria-live="polite"
                 >
                   <p className="text-[0.7rem] uppercase tracking-wide2 opacity-60">

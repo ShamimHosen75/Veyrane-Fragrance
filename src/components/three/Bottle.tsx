@@ -22,8 +22,9 @@ interface BottleProps {
   instant?: boolean;
 }
 
-const SWITCH_DURATION = 1.15;
-const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const SWITCH_DURATION = 1.7;
+/** Sine in-out: a gentle start and finish without the sharp mid-turn rush of a cubic. */
+const ease = (t: number) => -(Math.cos(Math.PI * t) - 1) / 2;
 
 /**
  * The Veyrane flacon: transmissive glass body, tinted liquid, printed label,
@@ -95,7 +96,7 @@ export const Bottle = ({ product, quality, switchDirection = 1, controls, instan
   );
 
   // Switch animation state
-  const sw = useRef({ t: 1, from: 0, dir: 1 as 1 | -1, labelSwapped: true, target: product });
+  const sw = useRef({ t: 1, from: 0, dir: 1 as 1 | -1, dip: 0, labelSwapped: true, target: product });
   useEffect(() => {
     const s = sw.current;
     if (s.target.id === product.id) return;
@@ -106,6 +107,11 @@ export const Bottle = ({ product, quality, switchDirection = 1, controls, instan
       materials.label.needsUpdate = true;
       return;
     }
+    // Start from the current angle so a switch that interrupts another never snaps.
+    const TAU = Math.PI * 2;
+    const current = spinRef.current?.rotation.y ?? 0;
+    const norm = ((current % TAU) + TAU) % TAU;
+    s.from = switchDirection === 1 ? norm : norm === 0 ? 0 : norm - TAU;
     s.t = 0;
     s.dir = switchDirection;
     s.labelSwapped = false;
@@ -116,7 +122,7 @@ export const Bottle = ({ product, quality, switchDirection = 1, controls, instan
   useFrame((_, delta) => {
     const s = sw.current;
     const theme = s.target.theme;
-    const k = instant ? 1 : 1 - Math.exp(-delta * 4.5);
+    const k = instant ? 1 : 1 - Math.exp(-delta * 3);
 
     // colour cross-fades
     materials.liquid.color.lerp(tmp.set(theme.bottleColor), k);
@@ -136,10 +142,11 @@ export const Bottle = ({ product, quality, switchDirection = 1, controls, instan
     }
     if (spinRef.current) {
       const e = ease(s.t);
-      spinRef.current.rotation.y = s.t < 1 ? e * Math.PI * 2 * s.dir : 0;
-      const dip = Math.sin(s.t * Math.PI);
-      spinRef.current.position.y = -dip * 0.12;
-      spinRef.current.scale.setScalar(1 - dip * 0.08);
+      const end = Math.PI * 2 * s.dir;
+      spinRef.current.rotation.y = s.t < 1 ? s.from + (end - s.from) * e : 0;
+      s.dip = THREE.MathUtils.damp(s.dip, s.t < 1 ? Math.sin(s.t * Math.PI) : 0, 6, delta);
+      spinRef.current.position.y = -s.dip * 0.12;
+      spinRef.current.scale.setScalar(1 - s.dip * 0.08);
     }
 
     // cap reveal
