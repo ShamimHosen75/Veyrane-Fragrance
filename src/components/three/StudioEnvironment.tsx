@@ -27,7 +27,7 @@ export const StudioEnvironment = ({ preset, quality, shadows = true, shadowY = -
 
   useFrame((_, delta) => {
     const p = LIGHTING[preset];
-    const k = 1 - Math.exp(-delta * 3);
+    const k = 1 - Math.exp(-delta * 2.2);
     if (key.current) {
       key.current.color.lerp(tmp.set(p.key), k);
       key.current.intensity = THREE.MathUtils.lerp(key.current.intensity, p.keyIntensity * 18, k);

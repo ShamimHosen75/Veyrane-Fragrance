@@ -217,10 +217,12 @@ export const products: Product[] = [
       metalColor: '#C9A877',
       labelColor: '#f8f3ec',
       labelInk: '#6d5638',
-      backgroundColor: '#E9E1D5',
-      glowColor: '#fff6e8',
-      textColor: '#1E1915',
-      accentColor: '#8C6B3F',
+      // Dark pearl-graphite stage so BLANC sits on the same dark luxury theme as the
+      // rest of the site. Change backgroundColor / glowColor here to tune it.
+      backgroundColor: '#16130F',
+      glowColor: '#7d6f5c',
+      textColor: '#F5EEE5',
+      accentColor: '#E3CFAE',
     },
     lightingPreset: 'pearl',
     topNotes: [
