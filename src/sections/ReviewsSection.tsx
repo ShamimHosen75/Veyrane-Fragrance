@@ -24,7 +24,7 @@ export const ReviewsSection = () => {
       ref={ref}
       id="reviews"
       aria-labelledby="reviews-title"
-      className="relative overflow-hidden bg-ivory py-24 text-obsidian md:py-36"
+      className="relative overflow-hidden bg-[#14110e] py-24 text-ivory md:py-36"
     >
       <div className="container-luxe">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
@@ -33,25 +33,20 @@ export const ReviewsSection = () => {
             eyebrow="Customer Reviews"
             title={
               <>
-                Words left <em className="editorial">behind</em>
+                Words left <em className="editorial gold-text">behind</em>
               </>
             }
           />
           <div data-reveal className="flex items-center gap-3">
             <button
               type="button"
-              className="icon-btn border-obsidian/20 text-obsidian hover:border-obsidian hover:text-obsidian"
+              className="icon-btn"
               onClick={() => scrollBy(-1)}
               aria-label="Previous reviews"
             >
               <ChevronLeft size={18} />
             </button>
-            <button
-              type="button"
-              className="icon-btn border-obsidian/20 text-obsidian hover:border-obsidian hover:text-obsidian"
-              onClick={() => scrollBy(1)}
-              aria-label="Next reviews"
-            >
+            <button type="button" className="icon-btn" onClick={() => scrollBy(1)} aria-label="Next reviews">
               <ChevronRight size={18} />
             </button>
           </div>
@@ -59,7 +54,7 @@ export const ReviewsSection = () => {
         {store.reviewsAreSamples && (
           <p
             data-reveal
-            className="mt-6 inline-flex items-center gap-2 rounded-full border border-burgundy/30 bg-burgundy/5 px-4 py-1.5 text-[0.68rem] font-semibold uppercase tracking-wide2 text-burgundy"
+            className="mt-6 inline-flex items-center gap-2 rounded-full border border-champagne/40 bg-champagne/5 px-4 py-1.5 text-[0.62rem] font-semibold uppercase tracking-wide2 text-champagne sm:text-[0.68rem]"
             data-testid="sample-reviews-label"
           >
             Sample reviews · demonstration content, not real customers
@@ -76,7 +71,7 @@ export const ReviewsSection = () => {
               <li
                 key={r.id}
                 data-reveal
-                className="w-[85%] shrink-0 snap-start border-t border-obsidian/15 pt-8 sm:w-[46%] lg:w-[31%]"
+                className="w-[85%] shrink-0 snap-start border-t border-ivory/15 pt-8 sm:w-[46%] lg:w-[31%]"
               >
                 <figure>
                   <div
@@ -88,15 +83,15 @@ export const ReviewsSection = () => {
                       <Star key={i} size={14} fill={i < r.rating ? 'currentColor' : 'none'} aria-hidden />
                     ))}
                   </div>
-                  <blockquote className="mt-6 font-display text-2xl leading-snug md:text-[1.7rem]">
+                  <blockquote className="mt-6 font-display text-xl leading-snug text-ivory/90 sm:text-2xl md:text-[1.7rem]">
                     “{r.content}”
                   </blockquote>
                   <figcaption className="mt-8 flex items-center justify-between gap-4 text-sm">
                     <span>
                       <span className="block font-semibold">{r.name}</span>
-                      {r.location && <span className="text-obsidian/55">{r.location}</span>}
+                      {r.location && <span className="text-ivory/55">{r.location}</span>}
                     </span>
-                    <span className="flex items-center gap-2 text-[0.68rem] uppercase tracking-wide2 text-obsidian/60">
+                    <span className="flex items-center gap-2 text-[0.68rem] uppercase tracking-wide2 text-ivory/60">
                       <span
                         className="h-2.5 w-2.5 rounded-full"
                         style={{ background: p.theme.bottleColor }}
