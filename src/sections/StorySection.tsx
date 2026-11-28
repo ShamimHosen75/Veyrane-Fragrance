@@ -54,7 +54,7 @@ export const StorySection = () => {
       <div
         aria-hidden
         data-parallax="0.4"
-        className="pointer-events-none absolute -left-10 top-10 select-none font-editorial text-[38vw] leading-none text-ivory/[0.025] md:text-[26vw]"
+        className="pointer-events-none absolute -left-10 top-10 select-none font-brand font-semibold text-[38vw] leading-none text-ivory/[0.025] md:text-[26vw]"
       >
         V
       </div>
@@ -70,7 +70,7 @@ export const StorySection = () => {
           </h2>
           <p
             data-story-quote
-            className="mt-10 max-w-2xl font-display text-2xl font-light leading-snug md:text-[2.1rem]"
+            className="mt-10 max-w-2xl font-display text-2xl font-normal leading-snug md:text-[2.1rem]"
           >
             {quote.split(' ').map((w, i) => (
               <span key={i} data-story-word className="inline-block pr-[0.25em]">

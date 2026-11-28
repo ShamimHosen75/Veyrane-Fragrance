@@ -68,19 +68,19 @@
     @apply font-sans text-[0.68rem] font-medium uppercase tracking-luxe text-champagne;
   }
   .display-xl {
-    @apply font-display font-light leading-[0.95] tracking-[-0.01em];
-    font-size: clamp(2.9rem, 7.4vw, 7.6rem);
+    @apply font-display font-semibold leading-[0.98] tracking-[-0.015em];
+    font-size: clamp(2.7rem, 6.6vw, 6.8rem);
   }
   .display-lg {
-    @apply font-display font-light leading-[1] tracking-[-0.01em];
+    @apply font-display font-semibold leading-[1.04] tracking-[-0.012em];
     font-size: clamp(2.4rem, 5.2vw, 5.2rem);
   }
   .display-md {
-    @apply font-display font-light leading-[1.05];
+    @apply font-display font-medium leading-[1.08];
     font-size: clamp(1.9rem, 3.4vw, 3.3rem);
   }
   .editorial {
-    @apply font-editorial italic;
+    @apply font-editorial font-medium italic;
   }
   .body-lg {
     @apply text-[1.02rem] leading-relaxed text-ivory/75 md:text-[1.08rem];

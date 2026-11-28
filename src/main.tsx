@@ -1,13 +1,9 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import '@fontsource/cormorant-garamond/300.css';
-import '@fontsource/cormorant-garamond/400.css';
-import '@fontsource/cormorant-garamond/500.css';
-import '@fontsource/cormorant-garamond/600.css';
-import '@fontsource/cormorant-garamond/300-italic.css';
-import '@fontsource/bodoni-moda/400.css';
-import '@fontsource/bodoni-moda/400-italic.css';
-import '@fontsource-variable/manrope';
+import '@fontsource-variable/playfair-display/wght.css';
+import '@fontsource-variable/playfair-display/wght-italic.css';
+import '@fontsource-variable/cinzel/wght.css';
+import '@fontsource-variable/jost/wght.css';
 import './styles/index.css';
 import { App } from './App';
 import { initAnalytics } from './lib/analytics';

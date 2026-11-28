@@ -9,7 +9,7 @@ export const Footer = () => (
   <footer className="relative overflow-hidden border-t border-bronze-border/60 bg-[#0f0d0b] pb-28 pt-20 md:pb-12">
     <div
       aria-hidden
-      className="pointer-events-none absolute -bottom-[0.18em] left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-editorial text-[22vw] leading-none text-ivory/[0.03]"
+      className="pointer-events-none absolute -bottom-[0.18em] left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-brand font-semibold text-[22vw] leading-none text-ivory/[0.03]"
     >
       Veyrane
     </div>

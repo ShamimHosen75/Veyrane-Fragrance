@@ -24,9 +24,9 @@ let fontsPromise: Promise<unknown> | null = null;
 const loadFonts = () => {
   if (typeof document === 'undefined' || !document.fonts) return Promise.resolve();
   fontsPromise ??= Promise.all([
-    document.fonts.load('600 40px "Cormorant Garamond"'),
-    document.fonts.load('400 40px "Bodoni Moda"'),
-    document.fonts.load('500 20px "Manrope Variable"'),
+    document.fonts.load('600 40px "Cinzel Variable"'),
+    document.fonts.load('700 40px "Cinzel Variable"'),
+    document.fonts.load('500 20px "Jost Variable"'),
   ]).catch(() => undefined);
   return fontsPromise;
 };
@@ -62,10 +62,10 @@ const draw = (canvas: HTMLCanvasElement, product: Product) => {
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.fillStyle = labelInk;
-  ctx.font = `600 ${Math.round(W * 0.085)}px "Cormorant Garamond", Georgia, serif`;
+  ctx.font = `600 ${Math.round(W * 0.07)}px "Cinzel Variable", Cinzel, Georgia, serif`;
   drawSpaced(ctx, 'VEYRANE', W / 2, H * 0.47, W * 0.03);
 
-  ctx.font = `400 ${Math.round(W * 0.155)}px "Bodoni Moda", Didot, Georgia, serif`;
+  ctx.font = `700 ${Math.round(W * 0.13)}px "Cinzel Variable", Cinzel, Georgia, serif`;
   ctx.fillStyle = metalColor;
   drawSpaced(ctx, product.shortName, W / 2, H * 0.63, W * 0.012);
 
@@ -77,7 +77,7 @@ const draw = (canvas: HTMLCanvasElement, product: Product) => {
   ctx.stroke();
 
   ctx.fillStyle = labelInk;
-  ctx.font = `500 ${Math.round(W * 0.036)}px "Manrope Variable", Manrope, sans-serif`;
+  ctx.font = `500 ${Math.round(W * 0.036)}px "Jost Variable", Jost, sans-serif`;
   drawSpaced(ctx, product.category.toUpperCase(), W / 2, H * 0.81, W * 0.012);
   ctx.globalAlpha = 0.75;
   drawSpaced(ctx, product.tagline.toUpperCase(), W / 2, H * 0.88, W * 0.008);

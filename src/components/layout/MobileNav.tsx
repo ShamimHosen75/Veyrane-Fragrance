@@ -29,7 +29,7 @@ export const MobileNav = () => {
               <a
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="flex items-baseline gap-4 py-2 font-display text-[2.4rem] font-light leading-tight text-ivory transition-colors hover:text-gold"
+                className="flex items-baseline gap-4 py-2 font-display text-[2.4rem] font-medium leading-tight text-ivory transition-colors hover:text-gold"
               >
                 <span className="tabular font-sans text-[0.65rem] tracking-wide2 text-champagne">
                   0{i + 1}

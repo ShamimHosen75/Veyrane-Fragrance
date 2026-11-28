@@ -111,7 +111,7 @@ export const CraftSection = () => {
                 <div className="absolute inset-0 z-20 rounded-[3px] border border-[#5a4a38] bg-gradient-to-b from-[#2b241e] to-[#16120f] shadow-[inset_0_10px_30px_rgba(0,0,0,0.7),0_40px_60px_-20px_rgba(0,0,0,0.8)]">
                   <div className="absolute inset-x-[8%] top-0 h-[22%] rounded-b-[50%] bg-black/60 blur-md" />
                   <div className="absolute inset-x-0 bottom-[14%] flex justify-center">
-                    <span className="font-display text-sm uppercase tracking-luxe text-champagne/80">
+                    <span className="font-brand text-sm font-medium uppercase tracking-luxe text-champagne/80">
                       Veyrane
                     </span>
                   </div>
